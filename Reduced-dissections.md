@@ -21,7 +21,7 @@ and I probably should have considered it earlier.
 
 # $3 \times 4$ rectangle
 
-The main primary columns \.{$jk$} ensure that
+The main primary columns {$jk$} ensure that
 cell $(j,k)$ is covered, for $0\le j < m$ and $0\le k < n$.
 And there are primary columns
 \.{x$a$} and \.{y$c$} for the at-least-once conditions.
