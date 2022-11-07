@@ -21,13 +21,13 @@ and I probably should have considered it earlier.
 
 # $3 \times 4$ rectangle
 
-The required items are 
+The required items
 
 ```
 00 01 02 03 10 11 12 13 20 21 22 23 1:4|x1 1:4|x2 1:3|y1 1:3|y2 1:3|y3 0:4|x01 0:4|x02 0:4|x03 0:4|x12 0:4|x13 0:4|x23 0:3|y01 0:3|y02 0:3|y03 0:3|y04 0:3|y12 0:3|y13 0:3|y14 0:3|y23 0:3|y24 0:3|y34
 ```
 
-and the options are
+and the options
 
 ```
  00 x01 y01
@@ -90,6 +90,13 @@ and the options are
  22 x2 y2 x23 y23
  22 23 x2 y2 x23 y24
  23 x2 y3 x23 y34
+```
+
+are consumed by `DLX3` solver that returns
+
+```
+(60 options, 33+0 items, 446 entries successfully read)
+Altogether 2161 solutions, 13456+1834771 mems, 73816 updates, 0 cleansings, 8616 bytes, 23572 nodes.
 ```
 
 # Source
