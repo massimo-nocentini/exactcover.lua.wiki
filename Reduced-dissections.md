@@ -26,7 +26,7 @@ cell $(j,k)$ is covered, for $0\le j < m$ and $0\le k < n$.
 And there are primary columns
 $x_a$ and $y_c$ for the at-least-once conditions.
 
-I also include primary columns $x_ab$ and $y_cd$;
+I also include primary columns $x_{ab}$ and $y_{cd}$;
 these are unrestricted, so they don't affect the number of
 solutions. They are, however, useful for compressing
 the output because they name the subrectangles of a solution.
