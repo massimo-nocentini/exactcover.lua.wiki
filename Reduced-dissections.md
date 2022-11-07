@@ -1,4 +1,23 @@
+# Intro
 
+This program generates `DLX3` data that finds all **reduced
+dissections** of an $m\times n$ rectangle into subrectangles.
+
+The allowable subrectangles $[a\dts b]\times[c\dts d]$ have
+$0\le a<b\le m$, $0\le c<d\le n$;
+so there are
+${m+1\choose2}\cdot
+ {n+1\choose2}$ possibilities.
+
+Furthermore we require that every $x\in(0\dts m)$ occurs at least
+once among the $a$'s; also that every $y\in(0\dts n)$ occurs at least
+once among the $c$'s. (Otherwise
+the dissection could be collapsed into a smaller one, by leaving out
+that coordinate value.)
+
+[I hacked this program from `MOTLEY-DLX`, because I thought of
+that one first --- although logically speaking, this one is simpler
+and I probably should have considered it earlier.]
 
 
 # Source
